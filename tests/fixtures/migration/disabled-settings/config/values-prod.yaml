@@ -1,0 +1,4 @@
+# Production values
+multiTenant: no
+rowLevelSecurity: off
+horizontalScaling: 0

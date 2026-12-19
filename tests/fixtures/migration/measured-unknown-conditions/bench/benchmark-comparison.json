@@ -1,0 +1,21 @@
+{
+  "workload": "UNKNOWN",
+  "hardware": "n/a",
+  "environment": "UNKNOWN",
+  "measuredAt": "2026-11-02T10:00:00Z",
+  "source": "bench/run-feed-bench.sh",
+  "results": [
+    {
+      "technology": "current",
+      "metric": "linesPerSecond",
+      "value": 1250000,
+      "unit": "lines/s"
+    },
+    {
+      "technology": "target",
+      "metric": "linesPerSecond",
+      "value": 9200000,
+      "unit": "lines/s"
+    }
+  ]
+}

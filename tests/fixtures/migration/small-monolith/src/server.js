@@ -1,0 +1,10 @@
+const express = require("express");
+const { bookingRouter } = require("./booking/routes");
+const { billingRouter } = require("./billing/routes");
+const { notificationRouter } = require("./notifications/routes");
+const app = express();
+app.use(express.json());
+app.use("/booking", bookingRouter);
+app.use("/billing", billingRouter);
+app.use("/notifications", notificationRouter);
+app.listen(3000);

@@ -1,0 +1,56 @@
+# Bagimliliklar (kok ve diger/ alt projesi dahil - npm ile yeniden kurulabilir)
+node_modules/
+diger/node_modules/
+
+# Eski kopyalar
+diger/
+
+# Next.js build ciktisi (derlenmis, kaynak degil)
+.next/
+diger/.next/
+out/
+
+# TypeScript incremental derleme onbellegi
+*.tsbuildinfo
+
+# Gercek ortam degiskenleri - sirlari icerir, asla commitlenmez
+.env
+.env.local
+.env.*.local
+diger/.env
+diger/.env.local
+
+# Test/coverage ciktilari
+coverage/
+diger/coverage/
+
+# Log dosyalari
+*.log
+npm-debug.log*
+
+# Isletim sistemi / editor kalintilari
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vitest/vite onbellegi
+.vite/
+
+# Yerel deploy / gizli artifaktlar (asla commit lenmez)
+body.json
+finishops-deploy.tar.gz
+mock-report.txt
+ecosystem.config.cjs
+tools/ollama-run/
+
+# Runtime: cloned repo workspaces and target registry
+.workspaces/
+data/
+
+dev-server.cmd
+
+# Finishops lisans private key — ASLA commit edilme (P0-1)
+license-private.pem
+*.pem
+!docs/**/*.pem.example

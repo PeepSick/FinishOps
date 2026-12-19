@@ -1,0 +1,26 @@
+# Files excluded from the build context — secrets/local files never enter the image
+node_modules
+.next
+.git
+.env
+.env.local
+.env.*.local
+*.log
+dev-server*.log
+dev.log
+coverage
+.codegraph
+
+# SECRETS — never included in the context
+license-private.pem
+*.pem
+data/git-credentials.json
+data/*.key
+
+# Local artifacts
+tsconfig.tsbuildinfo
+-w
+ollama
+ollama-req.json
+body.json
+mock-report.txt

@@ -1,0 +1,3 @@
+notes:
+  tenancy: "multi-tenant support is not required"
+  instances: "no multi-instance deployment"

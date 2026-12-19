@@ -1,0 +1,21 @@
+# FinishOps production compose (web server).
+# PostgreSQL is configured through DATABASE_URL in .env; run the job worker separately
+# with `npm run worker` (or a second service/container using the same image and env).
+services:
+  finishops:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: finishops-web
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      - NODE_ENV=production
+    ports:
+      - "127.0.0.1:3000:3000"
+    networks:
+      - default
+
+networks:
+  default:
+    name: finishops-default

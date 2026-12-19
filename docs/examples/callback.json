@@ -1,0 +1,19 @@
+{
+  "job": {
+    "id": 42,
+    "type": "scan",
+    "status": "completed",
+    "logs": [
+      {
+        "ts": "2026-12-15T10:00:00.000Z",
+        "level": "done",
+        "msg": "Scan completed"
+      }
+    ],
+    "output": {
+      "fileCount": 128,
+      "findingCount": 33
+    },
+    "error": null
+  }
+}

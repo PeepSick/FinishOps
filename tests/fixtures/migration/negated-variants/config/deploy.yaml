@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: kiosk
+  annotations:
+    tenancy: "doesn't need multi-user access"
+    rls: "RLS is not needed"
+    pitr: "no PITR required"
+    writers: "doesn't require concurrent writers"
+    instance: "no multi-instance deployment"
+    replica: "never runs read replicas"
+    ha: "high availability is not necessary"
+spec:
+  replicas: 1

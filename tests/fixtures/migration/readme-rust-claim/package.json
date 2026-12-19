@@ -1,0 +1,15 @@
+{
+  "name": "timezone-cli",
+  "version": "1.0.3",
+  "private": true,
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.13"
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0"
+  }
+}

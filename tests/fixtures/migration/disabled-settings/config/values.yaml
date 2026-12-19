@@ -1,0 +1,4 @@
+# Deployment settings for a single-tenant installation
+multi-tenant: false
+highAvailability: disabled
+PITR: none

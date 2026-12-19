@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in FinishOps is not working
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Security problem? Do not post it here.** Use [private vulnerability reporting](https://github.com/PeepSick/FinishOps/security/advisories/new).
+        Remove API keys, tokens, passwords and private context from everything you paste.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      description: Which scanner, check or screen is affected?
+      options:
+        - Web console
+        - CLI
+        - MCP tools
+        - API
+        - Security review
+        - Migration Advisor
+        - Docs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Also say what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FinishOps version or commit
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js version, PostgreSQL version
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (secrets removed)
+      render: shell

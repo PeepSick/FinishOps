@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: budget-api
+  annotations:
+    note: "not multi-tenant"
+    ha: "no high availability needed"
+spec:
+  replicas: 1
+  template:
+    spec:
+      containers:
+        - name: api
+          image: registry.example.invalid/budget-api:1.0.0

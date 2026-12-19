@@ -1,0 +1,21 @@
+{
+  "workload": "parse a fixed 1M-line feed file",
+  "hardware": "8-core x86_64, 16GB RAM",
+  "environment": "container, warm cache",
+  "measuredAt": "2026-11-02T10:00:00Z",
+  "source": "bench/run-feed-bench.sh",
+  "results": [
+    {
+      "technology": "current",
+      "metric": "startupTime",
+      "value": 800,
+      "unit": "ms"
+    },
+    {
+      "technology": "target",
+      "metric": "memory",
+      "value": 12,
+      "unit": "MB"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+# values (prod)
+multi-tenant: no
+multiInstance: disabled

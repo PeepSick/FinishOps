@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: teambooks-api
+spec:
+  replicas: 4
+  template:
+    spec:
+      containers:
+        - name: api
+          image: registry.example.invalid/teambooks-api:2.0.0

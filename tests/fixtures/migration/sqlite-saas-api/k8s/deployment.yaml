@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: teamtasks-api
+spec:
+  replicas: 6
+  template:
+    spec:
+      containers:
+        - name: api
+          image: registry.example.invalid/teamtasks-api:3.1.0
+          env:
+            - name: DATABASE_URL
+              value: sqlite:///data/teamtasks.sqlite
+          volumeMounts:
+            - { name: data, mountPath: /data }
+      volumes:
+        - name: data
+          persistentVolumeClaim: { claimName: teamtasks-data }

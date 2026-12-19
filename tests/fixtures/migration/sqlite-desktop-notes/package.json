@@ -1,0 +1,17 @@
+{
+  "name": "ledger-desktop",
+  "version": "0.9.0",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "electron": "^33.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.1"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "mailer-service",
+  "version": "0.4.1",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.14"
+  }
+}

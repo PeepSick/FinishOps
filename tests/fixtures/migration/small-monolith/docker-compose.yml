@@ -1,0 +1,9 @@
+# Fixture values only — test credentials, not real secrets.
+services:
+  app:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      DATABASE_URL: postgres://clinic:clinic@db:5432/clinic
+  db:
+    image: postgres:16-alpine

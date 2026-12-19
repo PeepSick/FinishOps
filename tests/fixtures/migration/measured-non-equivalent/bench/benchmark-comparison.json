@@ -1,0 +1,21 @@
+{
+  "workload": "parse 1M feed lines (current) vs parse 5M lines (target)",
+  "hardware": "current: 8-core x86_64, 16GB RAM; target: 32-core ARM, 64GB RAM",
+  "environment": "current: container, cold cache; target: bare metal, warm cache",
+  "measuredAt": "2026-11-02T10:00:00Z",
+  "source": "bench/run-feed-bench.sh",
+  "results": [
+    {
+      "technology": "current",
+      "metric": "linesPerSecond",
+      "value": 1250000,
+      "unit": "lines/s"
+    },
+    {
+      "technology": "target",
+      "metric": "linesPerSecond",
+      "value": 9200000,
+      "unit": "lines/s"
+    }
+  ]
+}
