@@ -4,15 +4,14 @@
 
 **Every project reaches 90%. FinishOps gets it to 100%.**
 
-*Autonomous Release Engineer*
+*An open-source release operations console for auditing, verifying and shipping software.*
 
-[![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)](https://nextjs.org)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?logo=typescript)](https://www.typescriptlang.org)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?logo=postgresql)](https://www.postgresql.org)
-[![Drizzle ORM](https://img.shields.io/badge/Drizzle-ORM-CCFF00)](https://orm.drizzle.team)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](#license)
+[![Release v1.1.0](https://img.shields.io/badge/release-v1.1.0-blue)](https://github.com/PeepSick/FinishOps/releases/tag/v1.1.0)
+[![License MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-339933)](https://nodejs.org/)
+[![Sponsor](https://img.shields.io/badge/sponsor-PeepSick-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/PeepSick)
 
-[Features](#features) · [Screenshots](#screenshots) · [Quick Start](#quick-start) · [API](#api) · [CLI](#cli) · [MCP](#mcp-tools) · [Platform Support](#platform-support)
+[**Website**](https://finishops.app) · [**Get started**](#quick-start) · [Features](#features) · [Screenshots](#screenshots) · [API](#api) · [CLI](#cli) · [Planned MCP](#mcp-tools) · [Release v1.1.0](https://github.com/PeepSick/FinishOps/releases/tag/v1.1.0)
 
 **Languages:** English · [Turkish](README.tr.md) · [German](README.de.md) · [French](README.fr.md) · [Spanish](README.es.md) · [Portuguese](README.pt.md) · [Russian](README.ru.md) · [Chinese](README.zh.md) · [Japanese](README.ja.md) · [Arabic](README.ar.md)
 
@@ -26,11 +25,15 @@
 
 You finished coding. 143 commits later — no release, no changelog, README outdated.
 
-FinishOps is a **release operations console** that takes over when the builder stops. It scans your repo, identifies missing pieces, and systematically completes your project to production readiness.
+FinishOps is a **release operations console** for the last mile: audit a repository, surface unfinished work, check its Definition of Done and prepare a verifiable release. You stay in control of what gets fixed and shipped.
 
 > *"No new feature until current milestone reaches Definition of Done."*
 
-Builder mode is off. We're not adding features — we're finishing what you started.
+![FinishOps dashboard showing release readiness, category scores and project audit activity](docs/screenshots/dashboard-overview.png)
+
+**The workflow:** Connect a repository → audit missing work → address the Finish Queue → verify the 10-point DoD → prepare a release.
+
+**Self-hosted MIT core:** Next.js + PostgreSQL, Node.js 22+, local Ollama security review and CLI. **Hosted Pro** is separate; see [Free vs Pro](#open-source-core-vs-finishops-pro). MCP tools listed below are *planned*, not shipped.
 
 ---
 
@@ -78,17 +81,22 @@ See [docs/migration-advisor.md](docs/migration-advisor.md) for architecture, sco
 
 ## Screenshots
 
-### Demo (GIF)
-
-![FinishOps demo: switching interface language and opening the report](docs/screenshots/demo.gif)
-
-*Assembled from real browser screenshots of the running app: English → Turkish → Arabic (RTL) and the report preview at `/api/report`.*
-
 ### Dashboard overview
+
+The first screen shows release readiness, category scores and audit activity.
 
 ![Dashboard overview with Release Readiness, Completion Engine and Project Auditor](docs/screenshots/dashboard-overview.png)
 
-*Release Readiness, category scores in Completion Engine and the live Project Auditor log.*
+### Language and report demo
+
+<details>
+<summary>Show the English → Turkish → Arabic (RTL) language switcher and PDF report GIF</summary>
+
+![FinishOps demo: switching interface language and opening the report](docs/screenshots/demo.gif)
+
+*Assembled from real browser screenshots of the running app; it demonstrates RTL layout rather than the full set of supported languages.*
+
+</details>
 
 ### Project Source and Repo Health Badge
 
@@ -108,11 +116,16 @@ See [docs/migration-advisor.md](docs/migration-advisor.md) for architecture, sco
 
 *Security Review with reviewer selection, plus Technical Debt Monitor and AI Rules & Personas.*
 
-### Language switcher (English / Turkish / Arabic)
+### Multilingual UI (10 languages)
+
+FinishOps supports English, Turkish, German, French, Spanish, Portuguese, Russian, Chinese, Japanese and Arabic. The Arabic example below demonstrates the right-to-left layout; untranslated keys may fall back to English.
+
+<details>
+<summary>View language-switching and RTL screenshots</summary>
 
 ![English, Turkish and Arabic RTL interface comparison](docs/screenshots/language-switcher.png)
 
-*The same console in English, Turkish and Arabic. Arabic switches the page to `dir="rtl"`; keys not yet translated fall back to English.*
+</details>
 
 ### PDF report preview
 
